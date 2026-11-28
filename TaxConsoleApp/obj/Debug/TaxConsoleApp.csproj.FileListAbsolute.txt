@@ -1,0 +1,10 @@
+D:\C#\TaxConsoleApp\bin\Debug\TaxConsoleApp.exe.config
+D:\C#\TaxConsoleApp\bin\Debug\TaxConsoleApp.exe
+D:\C#\TaxConsoleApp\bin\Debug\TaxConsoleApp.pdb
+D:\C#\TaxConsoleApp\bin\Debug\TaxLibrary.dll
+D:\C#\TaxConsoleApp\bin\Debug\TaxLibrary.pdb
+D:\C#\TaxConsoleApp\obj\Debug\TaxConsoleApp.csproj.AssemblyReference.cache
+D:\C#\TaxConsoleApp\obj\Debug\TaxConsoleApp.csproj.CoreCompileInputs.cache
+D:\C#\TaxConsoleApp\obj\Debug\TaxConso.AA26C53B.Up2Date
+D:\C#\TaxConsoleApp\obj\Debug\TaxConsoleApp.exe
+D:\C#\TaxConsoleApp\obj\Debug\TaxConsoleApp.pdb

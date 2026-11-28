@@ -1,0 +1,6 @@
+D:\C#\StudentLibrary\bin\Debug\StudentLibrary.dll
+D:\C#\StudentLibrary\bin\Debug\StudentLibrary.pdb
+D:\C#\StudentLibrary\obj\Debug\StudentLibrary.csproj.AssemblyReference.cache
+D:\C#\StudentLibrary\obj\Debug\StudentLibrary.csproj.CoreCompileInputs.cache
+D:\C#\StudentLibrary\obj\Debug\StudentLibrary.dll
+D:\C#\StudentLibrary\obj\Debug\StudentLibrary.pdb

@@ -1,0 +1,10 @@
+D:\C#\StudentClient\bin\Debug\StudentClient.exe.config
+D:\C#\StudentClient\bin\Debug\StudentClient.exe
+D:\C#\StudentClient\bin\Debug\StudentClient.pdb
+D:\C#\StudentClient\bin\Debug\StudentLibrary.dll
+D:\C#\StudentClient\bin\Debug\StudentLibrary.pdb
+D:\C#\StudentClient\obj\Debug\StudentClient.csproj.AssemblyReference.cache
+D:\C#\StudentClient\obj\Debug\StudentClient.csproj.CoreCompileInputs.cache
+D:\C#\StudentClient\obj\Debug\StudentC.916A0022.Up2Date
+D:\C#\StudentClient\obj\Debug\StudentClient.exe
+D:\C#\StudentClient\obj\Debug\StudentClient.pdb
