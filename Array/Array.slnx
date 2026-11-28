@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../Jagged Array/Jagged Array.csproj" Id="e9437607-c6c9-43a9-8feb-7b0619634d7d" />
+  <Project Path="../String/String.csproj" Id="fb520e0a-0a54-4eab-9819-4917148108c3" />
+  <Project Path="Array.csproj" Id="363a3dd1-e54f-4796-8796-9a1ce1ee8044" />
+</Solution>

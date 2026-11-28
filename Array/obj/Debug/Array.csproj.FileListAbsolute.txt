@@ -1,0 +1,7 @@
+D:\C#\Array\obj\Debug\Array.csproj.AssemblyReference.cache
+D:\C#\Array\obj\Debug\Array.csproj.CoreCompileInputs.cache
+D:\C#\Array\bin\Debug\Array.exe.config
+D:\C#\Array\bin\Debug\Array.exe
+D:\C#\Array\bin\Debug\Array.pdb
+D:\C#\Array\obj\Debug\Array.exe
+D:\C#\Array\obj\Debug\Array.pdb
