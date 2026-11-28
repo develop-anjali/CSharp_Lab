@@ -1,0 +1,6 @@
+D:\C#\SharedLibraryMca\bin\Debug\SharedLibraryMca.dll
+D:\C#\SharedLibraryMca\bin\Debug\SharedLibraryMca.pdb
+D:\C#\SharedLibraryMca\obj\Debug\SharedLibraryMca.csproj.AssemblyReference.cache
+D:\C#\SharedLibraryMca\obj\Debug\SharedLibraryMca.csproj.CoreCompileInputs.cache
+D:\C#\SharedLibraryMca\obj\Debug\SharedLibraryMca.dll
+D:\C#\SharedLibraryMca\obj\Debug\SharedLibraryMca.pdb

@@ -1,0 +1,7 @@
+D:\C#\SharedApp\bin\Debug\SharedApp.exe.config
+D:\C#\SharedApp\bin\Debug\SharedApp.exe
+D:\C#\SharedApp\bin\Debug\SharedApp.pdb
+D:\C#\SharedApp\obj\Debug\SharedApp.csproj.AssemblyReference.cache
+D:\C#\SharedApp\obj\Debug\SharedApp.csproj.CoreCompileInputs.cache
+D:\C#\SharedApp\obj\Debug\SharedApp.exe
+D:\C#\SharedApp\obj\Debug\SharedApp.pdb

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../TaxConsoleApp/TaxConsoleApp.csproj" Id="8005b4bf-83ed-4ea6-a378-6f0ce25670c1" />
+  <Project Path="TaxLibrary.csproj" Id="91c7b2bc-3736-4f26-9ea2-06002d62e840" />
+</Solution>

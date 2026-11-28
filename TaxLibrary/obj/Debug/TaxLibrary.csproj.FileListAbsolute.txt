@@ -1,0 +1,6 @@
+D:\C#\TaxLibrary\bin\Debug\TaxLibrary.dll
+D:\C#\TaxLibrary\bin\Debug\TaxLibrary.pdb
+D:\C#\TaxLibrary\obj\Debug\TaxLibrary.csproj.AssemblyReference.cache
+D:\C#\TaxLibrary\obj\Debug\TaxLibrary.csproj.CoreCompileInputs.cache
+D:\C#\TaxLibrary\obj\Debug\TaxLibrary.dll
+D:\C#\TaxLibrary\obj\Debug\TaxLibrary.pdb

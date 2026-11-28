@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../SharedApp/SharedApp.csproj" />
+  <Project Path="SharedLibraryMca.csproj" />
+</Solution>
