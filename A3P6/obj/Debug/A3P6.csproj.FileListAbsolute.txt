@@ -1,0 +1,2 @@
+D:\C#\A3P6\obj\Debug\A3P6.csproj.AssemblyReference.cache
+D:\C#\A3P6\obj\Debug\A3P6.csproj.CoreCompileInputs.cache
